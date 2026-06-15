@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>نظام الحجوزات</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>نظام حجز المواعيد</h1>
+
+    <div id="message"></div>
+
+    <form id="bookingForm">
+
+        <input
+            type="text"
+            id="patient"
+            placeholder="اسم المريض"
+            required
+        >
+
+        <input
+            type="text"
+            id="doctor"
+            placeholder="اسم الطبيب"
+            required
+        >
+
+        <input
+            type="date"
+            id="date"
+            required
+        >
+
+        <input
+            type="time"
+            id="time"
+            required
+	        min=""
+        >
+
+        <button type="submit">
+            حجز موعد
+        </button>
+
+    </form>
+
+    <hr>
+
+    <button onclick="loadAppointments()">
+        عرض المواعيد
+    </button>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>المريض</th>
+                <th>الطبيب</th>
+                <th>التاريخ</th>
+                <th>الوقت</th>
+                <th>الحالة</th>
+            </tr>
+        </thead>
+
+        <tbody id="appointmentsTable">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
